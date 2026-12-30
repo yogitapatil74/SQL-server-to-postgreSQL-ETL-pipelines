@@ -5,6 +5,8 @@
 [![Python Badge](https://img.shields.io/badge/python-3.10%2B-3670A0?style=flat-square&labelColor=blue&logo=python&logoColor=white&color=white)](https://www.python.org/) [![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-white?style=flat-square&labelColor=black)](https://learn.microsoft.com/en-us/sql/sql-server/what-s-new-in-sql-server-2022?view=sql-server-ver17) [![PostgreSQL Badge](https://img.shields.io/badge/PostgreSQL-13%2B-316192?style=flat-square&logo=postgresql&labelColor=blue&color=white&logoColor=white)](https://www.postgresql.org/) [![PDM](https://img.shields.io/badge/PDM-2.25.5-white?style=flat-square&labelColor=mediumpurple&logo=pdm&logoColor=white&color=white)](https://pdm.fming.dev)
 </div>
 
+> This project extends [python-etl-sql-postgres](https://github.com/kimberly-emerson/python-etl-sql-postgres), an original Python ETL pipeline by Kimberly Emerson. My contributions (version 0.2.0) are listed in [CHANGELOG.md](./CHANGELOG.md), and include bug fixes, pre-flight validation, transactional loading for each table, row-count reconciliation, automated tests and GitHub Actions.
+
 This repository contains a modular ETL orchestration pipeline from SQL Server to  PostgreSQL databases. It automates the full lifecycle of database teardown, schema creation, query mapping generation, data extraction, and data loading into production and test environments.
 
 ## 🪄 Overview
